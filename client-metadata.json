@@ -1,0 +1,16 @@
+{
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://github.com/deepseek-ai",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:6125/mcp/oauth/callback/fa4bc25c0111fd9d974b1653c9d929c073b550b22a5e57a3211fcbaad4f1f9e1"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
