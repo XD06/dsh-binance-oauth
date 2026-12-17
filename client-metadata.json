@@ -12,5 +12,6 @@
   "response_types": [
     "code"
   ],
-  "token_endpoint_auth_method": "none"
+  "token_endpoint_auth_method": "none",
+  "client_id": "https://xd06.github.io/dsh-binance-oauth/client-metadata.json"
 }
